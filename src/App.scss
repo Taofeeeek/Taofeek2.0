@@ -2,7 +2,11 @@
 
 @font-face {
   font-family: 'Poppins-SemiBold';
-  src: url('./assets/fonts/Poppins-SemiBold.ttf') format('ttf')
+  src: url('./assets/fonts/Poppins-SemiBold.ttf') format('truetype')
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
 }
 
 input,

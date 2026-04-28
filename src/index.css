@@ -34,7 +34,7 @@ section{
 
 #star
   {
-    top: -10px;
+    top: -20px;
     left: 77%;
     position: fixed;
     width: 2px;
@@ -68,7 +68,7 @@ section{
     transform: rotate(315deg) translateX(0);
     opacity: 1;
   }
-  11%
+  70%
   {
     opacity: 0;
   }
@@ -81,36 +81,36 @@ section{
 }
 
 #star:nth-child(2){
-  top: -10px;
+  top: -20px;
   left: 78%;
-  animation-duration: 8s;
+  animation-duration: 10s;
   animation-delay: 11.3s;
 }
 
 #star:nth-child(3){
-  top: -10px;
+  top: -20px;
   left: 78%;
-  animation-delay: 11.5s;
+  animation-delay: 16.5s;
   animation-duration: 10s;
 }
 
 #star:nth-child(4){
-  top: -10px;
-  left: 75%;
+  top: -20px;
+  left: 77%;
   animation-delay: 11.8s;
   animation-duration: 10s;
 }
 
 #star:nth-child(5){
-  top: -10px;
-  left: 70%;
+  top: -20px;
+  left: 75%;
   animation-delay: 12.3s;
   animation-duration: 10s;
 }
 
 #star:nth-child(6){
-  top: -10px;
-  left: 73%;
+  top: -20px;
+  left: 76%;
   animation-delay: 12s;
   animation-duration: 10s;
 }
@@ -699,8 +699,8 @@ section{
 
   #star
   {
-    top: 120px;
-    left: 107%;
+    top: 100px;
+    left: 108%;
     position: fixed;
     width: 2px;
     height: 2px;
@@ -717,36 +717,36 @@ section{
   }
 
   #star:nth-child(2){
-    top: 120px;
-    left: 108%;
+    top: 100px;
+    left: 109%;
     animation-duration: 8s;
     animation-delay: 11.3s;
   }
   
   #star:nth-child(3){
-    top: 120px;
-    left: 108%;
+    top: 100px;
+    left: 109%;
     animation-delay: 11.5s;
     animation-duration: 10s;
   }
   
   #star:nth-child(4){
-    top: 120px;
-    left: 105%;
+    top: 100px;
+    left: 106%;
     animation-delay: 11.8s;
     animation-duration: 10s;
   }
   
   #star:nth-child(5){
-    top: 120px;
-    left: 100%;
+    top: 100px;
+    left: 101%;
     animation-delay: 12.3s;
     animation-duration: 10s;
   }
   
   #star:nth-child(6){
-    top: 120px;
-    left: 103%;
+    top: 100px;
+    left: 104%;
     animation-delay: 12s;
     animation-duration: 10s;
   }

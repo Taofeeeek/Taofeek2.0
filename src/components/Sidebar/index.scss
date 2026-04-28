@@ -18,6 +18,7 @@
     .logo{
         text-align: center;
         // background: yellow;
+        height: 15vh;
     }
 
     #logo {
@@ -30,6 +31,7 @@
         display: block;
         text-align: center;
         padding: 10px 0;
+        min-height: 75vh;
         // background:#000411;
         // position:absolute;
         // background: blue;
@@ -66,14 +68,13 @@
 }
 
 #socials {
-    position: relative;
-    bottom: -10%;
     display: flex;
     list-style: none;
-    width: 100%;
+    width: 120px;
     text-align: left;
     margin: 0;
     padding: 0;
+    padding-top: 2vh;
     justify-content: center;
     // background: yellow;
     // background:#000411;
@@ -104,12 +105,14 @@
         z-index: 3;
         position: fixed;
         overflow: visible;
+        align-items: center;
         // background: red;
     
         .logo{
             text-align: center;
             padding-left: 2vw;
             // background: yellow;
+            height: 100%;
         }
     
         #logo {
@@ -119,6 +122,7 @@
     
         nav {
             width: 100%;
+            min-height: 100%;
             display: flex;
             text-align: center;
             padding:0 20px;
@@ -130,7 +134,7 @@
             align-items: center;
     
             a{
-                font-size: 13px;
+                font-size: 1.7vw;
                 margin: 0;
                 height: 51px;
                 text-decoration: none;
@@ -147,6 +151,7 @@
         display: inline;
         list-style: none;
         width: 100px;
+        height: 70%;
         text-align: center;
         margin: 0;
         padding: 0;
@@ -156,7 +161,8 @@
     
         li {
             font-size: 16px;
-            padding: 4.5px 5px;
+            padding: 0;
+            padding-top: 7%;
             &:hover{
                 svg{
                     color: #fff;
